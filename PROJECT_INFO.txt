@@ -1,0 +1,5 @@
+TheoremLab AI — Advanced Mathematical Theorem Prover prototype
+Extract this folder and run: py -m pip install -r requirements.txt
+Then: py -m uvicorn app.main:app --reload
+Open: http://127.0.0.1:8000
+Theme selector is in the upper-right corner; selection persists across refreshes.
